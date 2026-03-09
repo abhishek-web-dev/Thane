@@ -34,7 +34,7 @@
             background-position: center;
             display: flex;
             align-items: center;
-            padding-left: 120px;
+            padding:0 20px;
         }
 
         .hero-text {
@@ -98,19 +98,19 @@
         .info-item {
             display: flex;
             align-items: flex-start;
-            gap: 15px;
+            gap: 30px;
             margin-bottom: 25px;
         }
 
-        .info-item a{
-text-decoration: none !important;
-/* color:#000; */
-font-weight:500;
-}
+        .info-item a {
+            text-decoration: none !important;
+            /* color:#000; */
+            font-weight: 500;
+        }
 
-        .info-item a:hover{
-color: inherit;
-}
+        .info-item a:hover {
+            color: inherit;
+        }
 
         .icon {
             width: 45px;
@@ -130,6 +130,12 @@ color: inherit;
         .map {
             margin-top: 30px;
         }
+
+        /* @media(max-width:768px){
+.map iframe{
+height:250px;
+}
+} */
 
         .contact-form {
             height: 600px;
@@ -265,6 +271,694 @@ color: inherit;
             list-style: none;
             padding-left: 0;
         }
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 768px) {
+
+            .hero-banner {
+                height: 250px;
+                padding-left: 20px;
+                padding-right: 20px;
+                text-align: left;
+            }
+
+            .hero-text h1 {
+                font-size: 26px;
+            }
+
+            .hero-text p {
+                font-size: 14px;
+            }
+
+            /* CONTACT SECTION */
+
+            .contact-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .contact-left {
+                width: 100%;
+            }
+
+            .contact-form {
+                width: 100%;
+            }
+
+            /* MAP */
+
+            .map iframe {
+                height: 250px;
+            }
+
+            /* HEADING */
+
+            .contact-heading h2 {
+                font-size: 28px;
+            }
+
+            .small-title {
+                font-size: 18px;
+            }
+
+            .contact-heading h3 {
+                font-size: 20px;
+            }
+
+            /* FORM INPUTS */
+
+            .input-group input,
+            .input-group select {
+                height: 42px;
+                font-size: 14px;
+            }
+
+            .input-group textarea {
+                height: 100px;
+            }
+
+        }
+
+        /* ================= TABLET ================= */
+
+        @media (max-width: 1024px) {
+
+            .contact-container {
+                gap: 30px;
+            }
+
+            .hero-text h1 {
+                font-size: 34px;
+            }
+
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            background: black;
+            color: white;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            text-align: center;
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 50px 0;
+        }
+
+        .footer-col {
+            flex: 1;
+        }
+
+        .footer-col h3 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .footer-col p {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #ddd;
+        }
+
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        .footer-col ul li a:hover {
+            color: #8bc34a;
+        }
+
+        .footer-col a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 15px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+        }
+
+        @media (max-width:768px) {
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 25px;
+            }
+
+            .footer-col {
+                width: 100%;
+            }
+
+        }
+
+        .marque_client {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            align-items: center;
+        }
+
+        .marque_client li img {
+    height: 80px;
+}
+
+        .container-scroll {
+            max-width:1200px;
+margin:auto;
+padding:0 20px;
+margin-bottom: 120px;
+        }
+
+
+        /* SECTION SPACING */
+
+        .business-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            /* top bottom spacing + center */
+            padding: 0 20px;
+        }
+
+        /* FLEX BOX */
+
+        .business_box {
+            display: flex;
+            gap: 0;
+        }
+
+        /* COLUMN */
+
+        .business_box>div {
+            flex: 1;
+        }
+
+        /* BOX STYLE */
+
+        .left_box,
+        .right_box {
+            position: relative;
+            height: 580px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 40px;
+            color: #fff;
+        }
+
+        /* BACKGROUND */
+
+        .left_box {
+            position: relative;
+            color: white;
+            overflow: hidden;
+            background: url("https://img.freepik.com/free-photo/two-young-worker-leading-business-meeting-about-cryptocurrencies-office_1268-21499.jpg?semt=ais_rp_50_assets&w=740&q=80") center/cover no-repeat;
+            /* background: #d32f2f; */
+        }
+
+        .left_box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(220, 0, 0, 0.9);
+            /* red transparent */
+            z-index: 1;
+        }
+
+        .left_box * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .right_box {
+            position: relative;
+            background: url("https://www.gettogetherfinance.com/frontend_asset/main_pages/images/jaipur/tarning_banner.webp?v=1687199046") center/cover no-repeat;
+            color: white;
+            overflow: hidden;
+        }
+
+        .right_box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(50, 70, 110, 0.9);
+            z-index: 1;
+        }
+
+        .right_box * {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* LOGO */
+
+        .left_box img,
+        .right_box img {
+            width: 100px;
+            margin-bottom: 10px;
+        }
+
+        /* HEADING */
+
+        .left_box h4,
+        .right_box h4 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        /* PARAGRAPH */
+
+        .left_box p,
+        .right_box p {
+            max-width: 420px;
+            /* line-height:1.7; */
+            margin-bottom: 35px;
+            font-size: 15px;
+            font-family: poppins;
+        }
+
+        /* BUTTON */
+
+        .main_btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #fff;
+            color: #000;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* BUTTON ALIGNMENT FIX */
+
+        .left_box .main_btn,
+        .right_box .main_btn {
+            margin-top: auto;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width:768px) {
+
+            .business_box {
+                flex-direction: column;
+            }
+
+            .left_box,
+            .right_box {
+                height: auto;
+                padding: 60px 30px;
+            }
+
+        }
+
+        .call_div {
+            background: #1b3769;
+            padding: 20px 0;
+            /* top bottom spacing */
+            margin: 20px auto;
+            /* space above & below */
+        }
+
+        .call_div h1 {
+            color: #fff;
+            text-align: center;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .call_div p {
+            font-size: 15px;
+            color: #fff;
+            text-align: center;
+            font-family: poppins;
+            margin: auto;
+        }
+
+        .course-section {
+            padding: 70px 20px;
+            background: #f7f7f7;
+            text-align: center;
+        }
+
+        .course-title h2 {
+font-size: 43px;
+max-width:900px;
+margin:auto;
+}
+
+        .course-title p {
+            font-size: 20px;
+            text-decoration: underline;
+        }
+
+        .title-line {
+            width: 60px;
+            height: 4px;
+            background: #c22;
+            margin: 10px auto 20px;
+        }
+
+        .course-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .course-card {
+            background: #fff;
+            border-radius: 30px;
+            padding: 30px;
+            /* width: 350px; */
+            width:100%;
+max-width:350px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-card img {
+            width: 100px;
+            margin-bottom: 15px;
+        }
+
+        .course-card h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .course-card p {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .course-btn {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .live-btn {
+            background: #c22;
+            color: white;
+            padding: 8px 10px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .class-btn {
+            background: #1f3a64;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* SECTION */
+
+        .who-section {
+            width: 100%;
+            margin: 60px 0;
+            padding: 0;
+        }
+
+
+        .who-container {
+            display: flex;
+            width: 100%;
+        }
+
+        /* LEFT IMAGE */
+
+        .who-image {
+            flex: 1;
+        }
+
+        .who-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* RIGHT SIDE */
+
+        .who-content {
+            flex: 1;
+            background: url("https://dipeinstitute.com/assets/newsite/img/bg/bg_Ser.jpg");
+            color: white;
+            padding: 60px 90px 60px 60px;
+        }
+
+        .who-content h2 {
+            font-size: 30px;
+            margin-bottom: 40px;
+        }
+
+        /* GRID */
+
+        .who-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        /* ITEM */
+
+        .who-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .who-item i {
+            font-size: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .who-item p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px) {
+
+            .who-container {
+                flex-direction: column;
+            }
+
+            .who-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .who-content {
+                padding: 40px 30px;
+            }
+
+            .who-content h2 {
+                font-size: 24px;
+            }
+
+        }
+
+        /* TESTIMONIAL SECTION */
+
+.testim{
+width:100%;
+padding:80px 0;
+background:#f4f4f4;
+text-align:center;
+position:relative;
+}
+
+.testim .wrap{
+position:relative;
+max-width:900px;
+margin:auto;
+min-height:260px;
+}
+/* TITLE */
+
+.secccc h5{
+font-size: 35px;
+color:#c40000;
+letter-spacing:2px;
+margin-bottom:10px;
+}
+
+.secccc h1{
+font-size:40px;
+margin-bottom:50px;
+}
+
+/* SLIDER CONTENT */
+
+.testim .cont > div{
+display:none;
+}
+
+.testim .cont > div.active{
+display:block;
+}
+
+/* IMAGE */
+
+.testim .img img{
+width:110px;
+height:110px;
+border-radius:50%;
+margin-bottom:20px;
+object-fit:cover;
+}
+
+.testim .img{
+margin-top:20px;
+margin-bottom:15px;
+}
+
+/* NAME */
+
+.testim h2{
+font-size:18px;
+color:#ff7a00;
+margin-bottom:15px;
+}
+
+/* TEXT */
+
+.testim p{
+font-size:16px;
+line-height:1.6;
+max-width:750px;
+margin:auto;
+}
+
+/* ARROWS */
+
+.testim .arrow{
+position:absolute;
+top:55%;
+transform:translateY(-50%);
+font-size:32px;
+color:#333;
+cursor:pointer;
+z-index:10;
+}
+
+.testim .arrow.left{
+left:-60px;
+}
+
+.testim .arrow.right{
+right:60px;
+}
+
+/* DOTS */
+
+.testim .dots{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-top:30px;
+}
+
+.testim .dot{
+width:12px;
+height:12px;
+border-radius:50%;
+background:#999;
+cursor:pointer;
+}
+
+.testim .dot.active{
+background:#000;
+}
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+/* .testim .arrow.left{
+left:10px;
+}
+
+.testim .arrow.right{
+right:10px;
+} */
+
+.testim .arrow{
+top:50%;
+}
+
+.secccc h1{
+font-size:28px;
+}
+
+.testim p{
+font-size:14px;
+}
+
+}
+
+.logo-section{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+.cert .container{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+.marque_client{
+display:flex;
+gap:40px;
+align-items:center;
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.marque_client img{
+height:60px;
+}
     </style>
 
 </head>
@@ -291,7 +985,7 @@ color: inherit;
             <div class="contact-left">
 
                 <div class="contact-heading">
-                    <p class="small-title">Best Share Market Institute in Thane</p>
+                    <p class="small-title">Best Share Market Institute in Thane, Maharashtra</p>
                     <h2>Contact Us</h2>
                     <div class="underline"></div>
                     <h3>Thane Branch</h3>
@@ -327,13 +1021,13 @@ color: inherit;
                         <h4>Call Us:</h4>
                         <p>
                             <a href="tel:+918369899093">
-+91 83698 99093
-</a>
+                                +91 83698 99093
+                            </a>
                         </p>
                         <p><a href="tel:+919990649777">
-+91 99906 49777
-</a></p>
-                        
+                                +91 99906 49777
+                            </a></p>
+
                     </div>
                 </div>
 
@@ -396,6 +1090,604 @@ color: inherit;
 
     </section>
 
+    <div class="call_div">
+
+        <h1>Disclaimer</h1>
+        <p
+            style="color:#fff; text-align: center; font-family: poppins;margin-bottom:80px;margin-left: 80px; margin-right: 80px;">
+            DIPE INSTITUTE an Educational Institute for Analyzing, Discussing Generic Information
+            Related to Stocks, Investments and Strategies. We do not provide personalized recommendation
+            any stocks or investments. DIPE is not a stock broker/dealer, we are not an investment
+            advisor registered with SEBI. Stock trading is inherently risky and you agree to assume
+            complete and full responsibility for the outcomes of all trading decisions that you make,
+            including but not limited to loss of capital. None of the stock trading views/strategy by
+            DIPE should be construed as an offer to buy or sell securities, nor advice to do SO. DIPE
+            INSTITUTE is Stock Market Training Institute. All Strategies Which we Teach is for Training
+            and Learning Purpose only not for Advisory.</p>
+
+    </div>
+
+
+
+    <!-- <div class="container"> -->
+
+    <div class="business-section">
+        <div class="business_box row m0">
+
+            <div class="col-lg-6 p0">
+
+                <div class="left_box">
+
+                    <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png" style="width: 100px;">
+
+                    <h4>Online Live Classes</h4>
+
+                    <p></p>
+                    <p>DIPE INSTITUTE renders the best short-term online stock trading courses for beginners and
+                        experienced traders to help them learn the nitty-gritty of stock trading for a fruitful career.
+                        DIPE offers online live classes over Webcast technology to get its students experience hands-on
+                        training in the current financial market strategies. Our comprehensive online classes will
+                        foster your dream of becoming a stock market professional within a very short period. We offer a
+                        number of courses in fundamental and technical analysis and you can choose your favorite stream,
+                        according to your preference.</p>
+                    <p><a class="main_btn" href="https://dipeinstitute.com/site/onlineclasses">Read More</a></p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 p0">
+
+                <div class="right_box">
+
+                    <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png" style="width: 100px;">
+
+
+
+                    <h4>Classroom Classes</h4>
+
+                    <p>
+                    </p>
+                    <p>Being a leading stock market training center, DIPE Institute offers classroom training in
+                        different stock market strategies through its dedicated courses. The courses are mediated for
+                        beginners to start trading online and for traders who want to learn the trading hacks better for
+                        optimal ROI. These classes will not only help to handle one’s investment portfolio better but
+                        find a prospective career in financial trading with a decent income.</p>
+
+                    <a class="main_btn" href="https://dipeinstitute.com/site/classroomclasses">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="course-section">
+
+        <div class="course-title">
+
+            <h2>Diploma and NSE Certification Courses in Stock Market (Job Oriented Programs)</h2>
+
+            <div class="title-line"></div>
+
+            <p>We offer <b>Growth Trading Strategies</b> in Live Market with all Diploma Courses</p>
+
+        </div>
+
+
+        <div class="course-container">
+
+            <!-- COURSE 1 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Advance Diploma in Stock Market Professionals (ADSMP)</h3>
+
+                <p>Course Duration : 1 Year Program</p>
+
+                <p><b>Courses Fee : Rs 1,20,000/- + GST</b></p>
+
+                <p>In ADSMP 12 NSE & NCFM CERTIFICATION</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 2 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Diploma in Stock Market Professional (DSMP)</h3>
+
+                <p>Course Duration : 7 Months</p>
+
+                <p><b>Courses Fee : Rs 55,000/- + GST</b></p>
+
+                <p>In DSM 7 NSE <br> Certifications </p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 3 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Certified Stock Market Trader (CSMT)</h3>
+
+                <p>Course Duration : 4 Months</p>
+
+                <p><b>Courses Fee : Rs 25,000/- + GST</b></p>
+
+                <p>In CSMT 4 NSE <br>Certifications</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div style="background-color: #B31F24;">
+        <h3 style="color: white; text-align:center; font-size:25px; max-width:900px;margin:auto;text-align:center;">
+            
+            Become a Stock Market Professional / Trader / Investor / Advisor
+            Call Now (+91) 8369899093 (+91) 9990649777</h3>
+    </div>
+
+    <section class="course-section">
+
+        <div class="course-title">
+
+            <h2>Stock Market Courses for Investors, Traders
+                and Working Professionals</h2>
+
+            <div class="title-line"></div>
+
+            <!-- <p>We offer <b>Growth Trading Strategies</b> in Live Market with all Diploma Courses</p> -->
+
+        </div>
+
+
+        <div class="course-container">
+
+            <!-- COURSE 1 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Technical Analyst Trader<br> (TAT)</h3>
+
+                <p>Course Duration : 2 Months</p>
+
+                <p><b>Courses Fee : Rs 20,000/- +GST</b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 2 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Financial Market Trader <br>(FMT)</h3>
+
+                <p>Course Duration : 3 Months</p>
+
+                <p><b> Courses Fee : Rs 30,000/- +GST</b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 3 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Financial Market Professional (FMP)</h3>
+
+                <p>Course Duration : 4 months</p>
+
+                <p><b>Courses Fee : Rs 40,000/- +GST</b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="course-container">
+
+            <!-- COURSE 4 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Technical Analysis Course</h3>
+
+                <p>Course Duration : 1 Month</p>
+
+                <p><b>Courses Fee : Rs 13500/- +GST </b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 5 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Fundamental Analysis Course</h3>
+
+                <p>Course Duration : 1 Month </p>
+
+                <p><b>Courses Fee : Rs 13500/- +GST</b></p>
+
+                <p>Inclusive with Market & Data Analysis Strategies</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 6 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Options Trading Strategies Course</h3>
+
+                <p>Course Duration : 1 Month</p>
+
+                <p><b>Courses Fee : Rs 13500/- +GST</b></p>
+
+                <p>Inclusive with option Chain Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="who-section">
+
+        <div class="who-container">
+
+            <!-- LEFT IMAGE -->
+
+            <div class="who-image">
+                <img src="https://miro.medium.com/v2/1*9CXEqwj9U29Dv8MJQD_ZaA.gif">
+            </div>
+
+
+            <!-- RIGHT CONTENT -->
+
+            <div class="who-content">
+
+                <h2>Who all can do Stock Market Trading Courses From DIPE Institute</h2>
+
+                <div class="who-grid">
+
+                    <div class="who-item">
+                        <i class="fa fa-chart-line"></i>
+                        <p>Traders Losing Money in Stock Market</p>
+                    </div>
+
+                    <div class="who-item">
+                        <i class="fa fa-user-tie"></i>
+                        <p>Anyone who wants to be a consultant and sub-broker.</p>
+                    </div>
+
+                    <div class="who-item">
+                        <i class="fa fa-coins"></i>
+                        <p>Anyone who wants to trade in Stock Market for extra returns.</p>
+                    </div>
+
+                    <div class="who-item">
+                        <i class="fa fa-graduation-cap"></i>
+                        <p>Students of CA / CS / ICWA / CFA who want to upgrade their knowledge</p>
+                    </div>
+
+                    <div class="who-item">
+                        <i class="fa fa-user"></i>
+                        <p>Housewives and Retired Professional who want to generate extra income.</p>
+                    </div>
+
+                    <div class="who-item">
+                        <i class="fa fa-briefcase"></i>
+                        <p>After graduation / Post Graduation / MBA - Skilled Course for Quick job / Career.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="course-section">
+
+        <div class="course-title">
+
+            <h2>Advanced Level Courses For Professionals CA, CS, Brokers and Lawyer</h2>
+
+            <div class="title-line"></div>
+
+            <!-- <p>We offer <b>Growth Trading Strategies</b> in Live Market with all Diploma Courses</p> -->
+
+        </div>
+
+
+        <div class="course-container">
+
+            <!-- COURSE 1 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Diploma in Research Analyst (DRA)</h3>
+
+                <p>Course Duration :3 Month</p>
+
+                <p><b>Courses Fee : Rs 40,000/- + GST</b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 2 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Diploma in Financial Advisory (DFA)</h3>
+
+                <p>Course Duration : 6 Months</p>
+
+                <p><b>Courses Fee : Rs 55,000/- +GST</b></p>
+
+                <p>Inclusive with Growth Trading Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 3 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Derivative & Option Trader(DOT)</h3>
+
+                <p>Course Duration : 2 Months</p>
+
+                <p><b>Courses Fee : Rs 30,000/- +GST</b></p>
+
+                <p>Inclusive with Options Chain <br> Strategies*</p>
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="course-container">
+
+            <!-- COURSE 4 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Investment Advisory NISM XA Series</h3>
+
+                <p>Course Duration : 1 Month</p>
+
+                <p><b>Courses Fee : Rs 14,000/- + GST </b></p>
+
+                <!-- <p>Inclusive with Growth Trading Strategies*</p> -->
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20ADSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 5 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Research Analyst SEBI, NISM XV Series</h3>
+
+                <p>Course Duration : 1 Month</p>
+
+                <p><b>Courses Fee : Rs 14,000/- + GST</b></p>
+
+                <!-- <p>Inclusive with Market & Data Analysis Strategies</p> -->
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20DSMP%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE 6 -->
+
+            <div class="course-card">
+
+                <img src="https://dipeinstitute.com/assets/newsite/img/ifmc_logo-(1).png">
+
+                <h3>Investment Analyst & Portfolio Management</h3>
+
+                <p>Course Duration : 2 Months</p>
+
+                <p><b>Courses Fee : Rs 20,000/- + GST</b></p>
+
+                <!-- <p>Inclusive with option Chain Strategies*</p> -->
+
+                <div class="course-btn">
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Live%20Classes"
+                        class="live-btn">Live Classes</a>
+
+                    <a href="https://wa.me/918369899093?text=I%20want%20details%20for%20CSMT%20Classroom%20Classes"
+                        class="class-btn">Classroom Classes</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
     <!-- CONTENT SECTION -->
 
     <section class="content-section">
@@ -504,6 +1796,1069 @@ color: inherit;
         </div>
 
     </section>
+
+    <section id="testim" class="testim">
+
+        <div class="container">
+
+            <div class="section-title text-center secccc">
+                <h5>Testimonials</h5>
+                <h1>Our Recent Students Feedback</h1>
+            </div>
+        </div>
+        <div class="wrap">
+            <span id="right-arrow" class="arrow right fa fa-chevron-right"></span>
+            <span id="left-arrow" class="arrow left fa fa-chevron-left "></span>
+           
+
+            <div id="testim-content" class="cont">
+
+                <div>
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/inn.jpg" alt="">
+                    </div>
+                    <h2>Chandra Adhikari, student.</h2>
+                    <p></p>
+                    <p>Never thought I had the potential of earning money from the stock market. DIPE has brought out
+                        the true talent from me. The trainers are just fabulous. Thank you DIPE for introducing to a new
+                        me.</p>
+                    <p></p>
+                </div>
+                <div class="">
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/cc.jpg" alt=""></div>
+                    <h2>Deepak Agarwal. Retail Stockbroker.</h2>
+                    <p></p>
+                    <p>I have left my 9-6 job and concentrating for 4-5 hours a day I am generating more income than the
+                        job. Thank you DIPE.</p>
+                    <p></p>
+                </div>
+                <div class="">
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/cc1.png" alt="">
+                    </div>
+                    <h2>Mr. Rajeev Mehra, Full Time Trader.</h2>
+                    <p></p>
+                    <p>The course from DIPE INSTITUTE has given me a new lease of life and an opportunity to earn in
+                        stock market industry. Now I have started earning respect in the eyes of everyone. I urge all
+                        Traders and Investors to take this course and start earning.</p>
+                    <p></p>
+                </div>
+                <div class="inactive">
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/cc2.png" alt="">
+                    </div>
+                    <h2>Rohit Khurana, Marketing Professional.</h2>
+                    <p></p>
+                    <p>The courses by DIPE INSTITUTE&nbsp;is a life changer. I have started rethinking and shifting my
+                        career to the stock market where I can face real challenges every day with the option of earning
+                        much more than what I am earning presently.</p>
+                    <p></p>
+                </div>
+                <div class="active">
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/Anupam.jpeg" alt="">
+                    </div>
+                    <h2>Anupam Bhandari</h2>
+                    <p></p>
+                    <h2 style="margin-bottom: 13px;"><span style="font-size:11pt"><span style="line-height:115%"><span
+                                    style="font-family:Calibri,sans-serif"><span style="font-size:11.5pt"><span
+                                            style="background:white"><span style="line-height:115%"><span segoe=""
+                                                    style="font-family:p"><span
+                                                        style="color:#050505"><strong>Deepak Bhalla</strong> sir I am
+                                                        blessed to have a mentor like u who has stood by my side always
+                                                        and shown me the path to my success , you are the Real Guru of
+                                                        stock market and a great motivator and the way you have guided
+                                                        me in my career no one has ever done this for me <strong>DIPE
+                                                            INSTITUTE</strong> is like a place for me to
+                                                        worship.</span></span></span></span></span></span></span></span>
+                    </h2>
+                    <p></p>
+                </div>
+                <div>
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/Neena.jpeg" alt="">
+                    </div>
+                    <h2>Neena Jain</h2>
+                    <p></p>
+                    <h2 style="margin-bottom: 13px;"><span style="font-size:11pt"><span style="line-height:115%"><span
+                                    style="font-family:Calibri,sans-serif"><strong>DIPE INSTITUTE</strong> really gives
+                                    a great direction of their students. They taught all topics regarding market as well
+                                    as practical also.</span></span></span></h2>
+
+                    <h2 style="margin-bottom: 13px;"><span style="font-size:11pt"><span style="line-height:115%"><span
+                                    style="font-family:Calibri,sans-serif">When I joined this Institute I knew nothing
+                                    about share market but, today I feel too much confident and knowledgeable regarding
+                                    market weather it's currency market, commodity market or
+                                    F&amp;O.</span></span></span></h2>
+
+                    <h2 style="margin-bottom: 13px;"><span style="font-size:11pt"><span style="line-height:115%"><span
+                                    style="font-family:Calibri,sans-serif">So I feel blessed at my decision to join this
+                                    Institute.</span></span></span></h2>
+
+                    <h2 style="margin-bottom: 13px;"><span style="font-size:11pt"><span style="line-height:115%"><span
+                                    style="font-family:Calibri,sans-serif">Special thanks to <strong>Deepak Sir</strong>
+                                    for guiding me regarding what subjects to choose and really thanks to the whole team
+                                    of <strong>DIPE INSTITUTE</strong> from bottom of my heart to make me confident to
+                                    earn easily through trading.</span></span></span></h2>
+                    <p></p>
+                </div>
+                <div>
+                    <div class="img"><img src="https://dipeinstitute.com/assets/admin/banner_image/Gaurav Bhalla.jpeg"
+                            alt=""></div>
+                    <h2>Gaurav Bhalla</h2>
+                    <p></p>
+                    <p>I would like to Express My Gratitude towards the DIPE INSTITUTE that I joined here for 4 Months
+                        Course of <strong>Financial Market Professional</strong> when I started I thought that whether I
+                        can learn and do trade or not , however after One Month of Training I was enough capable to do
+                        the trading by my own , and after 3 Months I Earn the Profits of INR 202000, 78000, 66275, etc.
+                        &nbsp;&nbsp;</p>
+
+                    <p>I Personally Thank to DIPE INSTITUTE and to My Faculty Ms Mansa, she has Good Knowledge of Stock
+                        Market how it works and she gave a Simple Tricks to Pick the Stocks and to Earn Profits.</p>
+                    <p></p>
+                </div>
+                <div>
+                    <div class="img"><img
+                            src="https://dipeinstitute.com/assets/admin/banner_image/WhatsApp Image 2022-07-06 at 4.11.17 PM.jpeg"
+                            alt=""></div>
+                    <h2>Ranjeet</h2>
+                    <p></p>
+                    <p>The Best Institute to have Study of Stock Market. DIPE INSTITUTE&nbsp;Teaching Method of the
+                        Faculty is Very Good and the Labs are Fully Well Maintained. Faculty is very friendly &amp;
+                        Expert in Teaching. If Someone&nbsp;is looking for the Best Stock Market Trading Course then
+                        they must have Attend Classes in &nbsp;DIPE INSTITUTE&nbsp;for the Best Knowledge.</p>
+                    <p></p>
+                </div>
+                <div>
+                    <div class="img"><img
+                            src="https://dipeinstitute.com/assets/admin/banner_image/WhatsApp Image 2022-07-06 at 4.27.54 PM.jpeg"
+                            alt=""></div>
+                    <h2>Ayan Khan</h2>
+                    <p></p>
+                    <p>&nbsp;I have Done What I Wanted. &nbsp;DIPE INSTITUTE is Awesome.&nbsp;Best Place to Learn Stock
+                        Market,&nbsp;all Teachers are Shining Stars&nbsp;and Akash Sir Gave me the Best knowledge in
+                        Live Market Trading&nbsp;which Can Help me to Get Profit with Proper Trading
+                        Stratergies&nbsp;too. Thanks, DIPE INSTITUTE and Akash Sir,&nbsp;Soon I will make you Proud Sir.
+                    </p>
+                    <p></p>
+                </div>
+                <div>
+                    <div class="img"><img
+                            src="https://dipeinstitute.com/assets/admin/banner_image/WhatsApp Image 2022-11-25 at 15.28.53.jpeg"
+                            alt=""></div>
+                    <h2>Suraj Singh</h2>
+                    <p></p>
+                    <p>To be very honest, DIPE&nbsp;INSTITUTE&nbsp;is One Stop Solution to be a 5 Star Trader.<br>
+                        I enrolled my self at Diploma in Stock Market Professional which is a Job Oriented Course. This
+                        course is just amazing. One good thing and which is also unique about DIPE Institute is that
+                        they are having dedicate&nbsp;team to resolve doubts almost instantly and the persons who are
+                        clearing our doubts seems to be insightful of their work. &nbsp;If i have to rate for this
+                        course out of 10 I&nbsp;will deffinately&nbsp;give 11 because this course is just amazing.
+                        Thankyou DIPE&nbsp;INSTITUTE&nbsp;for this amazing course and special thanks to Mr. DEEPAK
+                        BHALLA SIR who provided us with the best faculties or teachers. All the faculties are so good
+                        but my favourite one is Mr. Prateek Sir who believe in me and motivates me to do better. Now
+                        I&nbsp;am working with&nbsp;HDFC SECURITIES as a Digital Relationship Manager. So just go enroll
+                        and start your trading journey from Delhi NCR&nbsp;Best Stock Market Institute.</p>
+                    <p></p>
+                </div>
+            </div>
+
+             <ul id="testim-dots" class="dots">
+                <!-- <li class="dot"></li>
+                <li class="dot"></li>
+                <li class="dot"></li>
+                <li class="dot"></li> -->
+            </ul>
+
+
+
+        </div>
+
+
+
+    </section>
+
+    <section>
+        <div class="container-scroll">
+            <div class="titleee text-center">
+
+                <h3 style="text-align: center; font-size: 35px;">NSE/ NCFM/ NISM/ SEBI CERTIFICATIONS</h3>
+                <div class="divivi"></div>
+
+                <h5></h5>
+
+            </div>
+            <div class="row"><br>
+                <marquee scrollamount="5" scrolldelay="190" direction="left" loop="infinite">
+                    <!-- <marquee scrollamount="3" direction="up" height="300"> -->
+                    <ul class="marque_client">
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi1.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi2.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi3.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi4.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi5.png"
+                                class="img-responsive"> </li>
+
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/certi6.png"
+                                class="img-responsive"> </li>
+
+
+
+                    </ul>
+                </marquee>
+
+
+            </div>
+        </div>
+    </section>
+
+    <div class="cert">
+
+    <div class="container">
+        <div class="titleee text-center">                     
+
+                        <h3 style="text-align: center; font-size: 35px;">Our Preferred Employer </h3>
+            <div class="divivi"></div>
+
+  <h5></h5>
+
+                    </div>
+<div class="row">
+       <marquee scrollamount="9" scrolldelay="190" direction="left">
+                    <ul class="marque_client">
+                        
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                          
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                           
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                            
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em1.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em2.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em3.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em4.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em5.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em6.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em7.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em8.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em9.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em10.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em11.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em12.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em13.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em14.png" class="img-responsive"> </li>
+                         
+                        <li><img src="https://dipeinstitute.com/assets/admin/banner_image/em15.png" class="img-responsive"> </li>
+                                                
+                         
+ 
+                    </ul>
+                </marquee>
+    
+    
+        </div>
+           
+    </div>
+
+		<!-- START FOOTER -->
+
+    </div>
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- ABOUT -->
+
+            <div class="footer-col">
+
+                <h3>DIPE Institute</h3>
+
+                <p>
+                    DIPE Institute is one of India’s leading stock market training institutes providing professional
+                    education in trading, investment strategies and financial market analysis.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-col">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-col">
+
+                <h3>Contact</h3>
+
+                <p>
+                    <i class="fa fa-location-dot"></i>
+                    Thane West, Maharashtra
+                </p>
+
+                <p>
+                    <i class="fa fa-phone"></i>
+                    <a href="tel:+918369899093">+91 83698 99093</a>
+                </p>
+
+                <p>
+                    <i class="fa fa-envelope"></i>
+                    <a href="mailto:thane@dipeinstitute.com">
+                        thane@dipeinstitute.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 DIPE Institute Pvt. Ltd. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+<script>
+
+var slider = document.querySelectorAll("#testim-content > div");
+var dots = document.querySelectorAll(".dot");
+var next = document.getElementById("right-arrow");
+var prev = document.getElementById("left-arrow");
+
+let index = 0;
+
+function showSlide(i){
+
+slider.forEach((s)=>s.classList.remove("active"));
+dots.forEach((d)=>d.classList.remove("active"));
+
+slider[i].classList.add("active");
+dots[i].classList.add("active");
+
+}
+
+next.onclick=function(){
+index++;
+if(index >= slider.length) index=0;
+showSlide(index);
+}
+
+prev.onclick=function(){
+index--;
+if(index < 0) index=slider.length-1;
+showSlide(index);
+}
+
+dots.forEach((dot,i)=>{
+dot.onclick=function(){
+index=i;
+showSlide(index);
+}
+});
+
+showSlide(index);
+
+setInterval(()=>{
+index++;
+if(index >= slider.length) index=0;
+showSlide(index);
+},5000);
+</script>
 
 </body>
 
